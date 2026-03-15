@@ -1,6 +1,7 @@
 document.addEventListener('DOMContentLoaded', function() {
     let dictionaryTerms = [
         // Your terms go here
+        { term: 'MCP (Model Context Protocol)', definition: 'An open protocol that allows AI models like Claude to connect to external tools and data sources — such as Gmail, calendars, or databases — so the AI can take actions and retrieve live information during a session.' },
         { term: 'Cloud', definition: 'A global network of remote servers hooked up to the Internet to store, manage, and process data.' },
         { term: 'Framework', definition: 'An abstraction in which software providing generic functionality can be selectively changed by additional user-written code.' },
         { term: 'Ruby on Rails', definition: 'A server-side web application framework written in Ruby under the MIT License.' },
